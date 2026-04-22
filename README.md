@@ -8,21 +8,21 @@ The goal of this assignment is to create a small React application that allows u
 
 1. GitHub User Search
 
-- - User can type a username or part of a username into an input field.
-- - The app will fetch users from the GitHub API based on that input.
-- - Display a list of matching users, showing at least their avatar and username.
+  - User can type a username or part of a username into an input field.
+  - The app will fetch users from the GitHub API based on that input.
+  - Display a list of matching users, showing at least their avatar and username.
 
 2. Display User Repositories
 
-- - After clicking on any user from the search results, fetch and display a list of that user's public repositories.
-- - Show basic information for each repository (e.g., name, description, stars).
+  - After clicking on any user from the search results, fetch and display a list of that user's public repositories.
+  - Show basic information for each repository (e.g., name, description, stars).
 
 ## Requirements:
 
 - React Application
 - Use GitHub's public API to fetch user and repository data:
-- - Search users: https://api.github.com/search/users?q={username}
-- - List user repositories: https://api.github.com/users/{username}/repos
+  - Search users: https://api.github.com/search/users?q={username}
+  - List user repositories: https://api.github.com/users/{username}/repos
 
 ## What We Expect from You:
 
